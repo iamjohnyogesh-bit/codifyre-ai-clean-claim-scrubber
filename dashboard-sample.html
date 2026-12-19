@@ -240,6 +240,15 @@ main{align-items:start;}
 .col{height:auto; min-height:180px; padding-top:8px;}
 .col div{height:auto;}
 .col small{display:block; font-size:12px; line-height:16px; color:var(--secondary); margin:2px 0;}
+
+/* grid items shrink so wide tables scroll inside their card instead of widening the page */
+main>*{min-width:0;}
+section{min-width:0;}
+.scroll{max-width:100%;}
+@media (max-width:640px){
+  th,td{white-space:normal; padding:10px 12px;}
+  .card,.panel,section{border-radius:18px;}
+}
 </style></head><body><div class="wrap">
 <header><div class="brand"><div class="logo">C</div><div><div class="brand-name">Codifyre AI</div><div class="brand-sub">Clean Claim Scrubber</div></div></div><div class="spacer"></div><button class="toggle" id="theme-toggle" type="button">Dark mode</button></header><div class="pagehead"><h1>Clean claim scrub</h1><p class="sub">Generated 2026-12-20</p></div>
 <div class="cards"><div class="card"><div class="label">Claims scrubbed</div><div class="value ">85</div><div class="sub"></div></div>

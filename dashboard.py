@@ -249,6 +249,15 @@ main{align-items:start;}
 .col{height:auto; min-height:180px; padding-top:8px;}
 .col div{height:auto;}
 .col small{display:block; font-size:12px; line-height:16px; color:var(--secondary); margin:2px 0;}
+
+/* grid items shrink so wide tables scroll inside their card instead of widening the page */
+main>*{min-width:0;}
+section{min-width:0;}
+.scroll{max-width:100%;}
+@media (max-width:640px){
+  th,td{white-space:normal; padding:10px 12px;}
+  .card,.panel,section{border-radius:18px;}
+}
 """
 
 THEME_SCRIPT = """
