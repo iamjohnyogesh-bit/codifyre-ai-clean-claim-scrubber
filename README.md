@@ -11,7 +11,7 @@
 - a console report (clean rate, findings by rule, error dollars by payer)
 - a machine-readable JSON summary
 - a line-level findings CSV you can hand back to billers
-- an interactive HTML dashboard (dark theme default with a light/dark toggle, persisted per visitor)
+- an interactive HTML dashboard (light theme default with a dark/light toggle, persisted per visitor)
 
 Zero dependencies: pure Python 3.9+ standard library.
 
@@ -66,8 +66,8 @@ python3 claim_scrubber.py data/sample_claims.csv \
 
 # 3. Build the dashboard
 python3 dashboard.py out/summary.json -o dashboard.html
-# open dashboard.html in any browser - dark theme by default,
-# sun/moon button in the header flips to light and remembers your choice
+# open dashboard.html in any browser - light theme by default,
+# the button in the header flips to dark and remembers your choice
 
 # 4. Run the test suite (16 tests)
 python3 -m unittest discover -s tests -v
